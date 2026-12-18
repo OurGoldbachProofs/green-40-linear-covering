@@ -1,0 +1,39 @@
+name: Lean verification
+on:
+  push:
+    paths:
+      - '**.lean'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - 'lean-toolchain'
+      - 'provenance.json'
+      - 'audit_check.py'
+      - '.github/workflows/verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: '3'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 audit_check.py
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: 'false'
+          build: 'true'
+          use-mathlib-cache: 'true'
+          use-github-cache: 'false'
+      - name: Check dependencies and axioms
+        shell: bash
+        run: |
+          set -eo pipefail
+          lake env lean --version
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+          lake env lean Audit.lean | tee audit.txt
+          python3 audit_check.py audit.txt

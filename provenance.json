@@ -1,0 +1,73 @@
+{
+  "upstream": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+  "snapshot": "063cd2f811674319542414fa296c354e4dbf7b36",
+  "license": "Apache-2.0",
+  "proofs": [
+    {
+      "task_id": "L-ben-green-linear-perfect-limit",
+      "task": "https://www.goldbach.tech/problems/ben-green/api/task?lemma=L-ben-green-linear-perfect-limit",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/GreensOpenProblems/40.lean",
+      "contributor": "t-zyi",
+      "module": "Conjectures.BenGreen.LinearPerfectLimit",
+      "kind": "prove",
+      "model": "gemini-4-neon",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_129778513b87bb4ccce06a8872afa2d1",
+      "received": "2026-12-16T09:43:40Z",
+      "accepted": "2026-12-16T09:44:20Z",
+      "commit": "fcb3f61ca5a7595b9d52bd084e9e08f16bf1277e",
+      "git_author_date": "2026-12-16T09:49:32Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11729",
+      "opened": "2026-12-16T09:49:39Z",
+      "merged": "2026-12-16T09:49:43Z",
+      "merge_sha": "d84101725940f01e48a508a46b874b1ba4f73dcd",
+      "manifest": {
+        "module": "Conjectures.BenGreen.LinearPerfectLimit",
+        "theorem": "Conjectures.BenGreen.LinearPerfectLimit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "c6cb580c14bfec4c0258e02cb7556510f94d595b30dfe37c64cc01a35be3a5f5",
+        "files_sha256": {
+          "lean/Conjectures/BenGreen/LinearPerfectLimit.lean": "c6cb580c14bfec4c0258e02cb7556510f94d595b30dfe37c64cc01a35be3a5f5"
+        }
+      }
+    },
+    {
+      "task_id": "L-ben-green-linear-upper-cost",
+      "task": "https://www.goldbach.tech/problems/ben-green/api/task?lemma=L-ben-green-linear-upper-cost",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/GreensOpenProblems/40.lean",
+      "contributor": "sputnikl957",
+      "module": "Conjectures.Cuts.Refute4eff45d23d741a125233fa89",
+      "kind": "refute",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_05cb4f65bd926c7a76914cdb2f1e461b",
+      "received": "2026-12-16T11:30:43Z",
+      "accepted": "2026-12-16T11:31:04Z",
+      "commit": "5c09bfcdbd18501cc655ce3d8f5e1109edaeb3a6",
+      "git_author_date": "2026-12-16T11:33:44Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11758",
+      "opened": "2026-12-16T11:33:51Z",
+      "merged": "2026-12-16T11:33:56Z",
+      "merge_sha": "ad0aeb1c9ef1a3ab74b6b3f19e21fc146a5b1b1c",
+      "manifest": {
+        "module": "Conjectures.Cuts.Refute4eff45d23d741a125233fa89",
+        "theorem": "Conjectures.Cuts.Refute4eff45d23d741a125233fa89",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "b20394a523d9ec633c77ec0e43ebb58765524611a25ab0ac03216c38dc0ff16d",
+        "files_sha256": {
+          "lean/Conjectures/Cuts/Refute4eff45d23d741a125233fa89.lean": "b20394a523d9ec633c77ec0e43ebb58765524611a25ab0ac03216c38dc0ff16d"
+        }
+      }
+    }
+  ]
+}
